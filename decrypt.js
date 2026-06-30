@@ -55,11 +55,6 @@ const si = Buffer.from(decode(10), 'hex');
 const encryptedFile = 'v72HYLU3OpRBznc.ini'; 
 
 
-if (!fs.existsSync(encryptedFile)) {
-  console.error(`الملف "${encryptedFile}" مش موجود في المجلد!`);
-  console.error(`تأكد من اسم الملف أو عدّل الاسم في السكربت.`);
-  process.exit(1);
-}
 
 const encrypted = fs.readFileSync(encryptedFile);
 
